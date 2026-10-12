@@ -1,2 +1,3 @@
-# Kaspi-hub
-Сайт для дашборда каспи продавца
+# Oxc Types
+
+Typescript definitions for Oxc AST nodes.
