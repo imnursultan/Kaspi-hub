@@ -5,6 +5,7 @@ const links = [
   { to: "/", label: "Главная", end: true },
   { to: "/orders", label: "Заказы" },
   { to: "/products", label: "Товары" },
+  { to: "/import", label: "Копирование" },
   { to: "/stock", label: "Склад" },
   { to: "/pricing", label: "Прайс-лист" },
   { to: "/packing", label: "Упаковка" },

@@ -69,3 +69,31 @@ tr:last-child td { border-bottom: 0; }
   .input { width: 100%; min-width: 0; }
   .footer-inner { flex-direction: column; }
 }
+
+/* копирование карточек с маркетплейсов */
+.banner { padding: 10px 14px; border-radius: 8px; margin: 0 0 16px; }
+.banner-bad { background: color-mix(in srgb, var(--bad) 14%, var(--card)); color: var(--bad); }
+.banner-ok { background: color-mix(in srgb, var(--ok) 14%, var(--card)); color: var(--ok); }
+.banner-warn { background: color-mix(in srgb, var(--warn) 16%, var(--card)); color: var(--warn); }
+.field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+.field-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.field-row .field { margin-bottom: 12px; }
+.input.grow { width: 100%; }
+textarea.input { resize: vertical; font: inherit; line-height: 1.45; }
+.pre-wrap { white-space: pre-wrap; }
+.ai-panel .filters { margin-bottom: 8px; }
+.suggestion { border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin-top: 12px; background: var(--bg); }
+.suggestion p { margin: 0 0 8px; }
+.thumbs { display: flex; gap: 8px; flex-wrap: wrap; }
+.thumb { margin: 0; width: 96px; }
+.thumb img, .thumbs > img { width: 96px; height: 96px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); }
+.thumb-drop { display: block; width: 100%; margin-top: 4px; border: 0; background: none; color: var(--muted); font: inherit; font-size: .75rem; cursor: pointer; }
+.thumb-drop:hover { color: var(--bad); }
+.preview { display: grid; grid-template-columns: 280px 1fr; gap: 20px; }
+.preview-media img { width: 100%; border-radius: 10px; border: 1px solid var(--line); margin-bottom: 8px; }
+.preview-media .thumbs img { width: 48px; height: 48px; }
+.preview-empty { display: grid; place-items: center; height: 200px; border: 1px dashed var(--line); border-radius: 10px; }
+.preview-body h3 { margin: 0 0 4px; font-size: 1.25rem; }
+.preview-body td { white-space: normal; }
+details summary { cursor: pointer; margin-bottom: 8px; }
+@media (max-width: 640px) { .preview { grid-template-columns: 1fr; } }

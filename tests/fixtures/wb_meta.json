@@ -1,0 +1,19 @@
+{
+  "imt_name": "Наушники беспроводные TWS с шумоподавлением",
+  "subj_name": "Наушники",
+  "subj_root_name": "Электроника",
+  "description": "Беспроводные наушники с активным шумоподавлением. Время работы до 30 часов.",
+  "selling": {"brand_name": "Soundcore"},
+  "options": [
+    {"name": "Тип подключения", "value": "Bluetooth"},
+    {"name": "Цвет", "value": "чёрный"},
+    {"name": "Пустое", "value": ""}
+  ],
+  "grouped_options": [
+    {"group_name": "Основные", "options": [
+      {"name": "Гарантия", "value": "12 месяцев"},
+      {"name": "Цвет", "value": "дубль"},
+      {"name": "Совместимость", "value": ["iOS", "Android"]}
+    ]}
+  ]
+}
